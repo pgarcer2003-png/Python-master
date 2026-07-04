@@ -1,0 +1,1 @@
+resto = lambda x, y: x % y

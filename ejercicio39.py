@@ -1,0 +1,11 @@
+import math
+
+def calcular_area(figura, datos):
+    if figura == "rectangulo":
+        return datos[0] * datos[1]
+    elif figura == "circulo":
+        return math.pi * datos[0] ** 2
+    elif figura == "triangulo":
+        return (datos[0] * datos[1]) / 2
+    else:
+        raise ValueError("Figura no válida")
